@@ -1,0 +1,246 @@
+IA a Fé? — Biblioteca de 24 Prompts Ministeriais
+Módulo 4 — Inteligência Artificial nos Ministérios da Igreja
+
+COMO USAR: substitua os campos entre colchetes, teste, refine e revise. Não insira dados pessoais reais sem autorização. Confirme referências bíblicas e obtenha aprovação da liderança.
+
+PROMPT 01 | Ensino bíblico e EBD | Plano de aula expositiva
+Objetivo: Estruturar uma aula fiel ao texto
+Quando usar: Antes do preparo final de uma aula
+PROMPT:
+Atue como assistente de planejamento pedagógico bíblico, não como autoridade doutrinária. Prepare um esboço de aula de [DURAÇÃO] para [PÚBLICO] sobre [PASSAGEM]. Organize objetivo, leitura integral do texto, observações do contexto, perguntas de compreensão, aplicação e conclusão. Diferencie afirmações explícitas do texto de interpretações propostas. Não invente citações, fatos históricos nem referências. Destaque dúvidas que o professor deve conferir na Bíblia e em fontes confiáveis.
+Campos: [DURAÇÃO], [PÚBLICO], [PASSAGEM]
+Refinamento: Reduza para [TEMPO] e formule perguntas abertas mais simples.
+Cuidado: Professor e liderança devem conferir exegese, contexto e doutrina.
+------------------------------------------------------------------------
+
+PROMPT 02 | Ensino bíblico e EBD | Perguntas de discussão
+Objetivo: Promover leitura e participação
+Quando usar: Após selecionar a passagem
+PROMPT:
+Ajude-me a elaborar [QUANTIDADE] perguntas para um grupo de [PÚBLICO] a partir de [PASSAGEM], sobre [TEMA]. Separe em observação do texto, compreensão do contexto e aplicação pessoal. Não responda pelos participantes. Evite pressupor fatos não presentes na passagem. Entregue em tabela com pergunta, propósito e tempo sugerido. Indique quais pressupostos merecem conferência.
+Campos: [QUANTIDADE], [PÚBLICO], [PASSAGEM], [TEMA]
+Refinamento: Converta as perguntas 3 e 4 em linguagem acessível a visitantes.
+Cuidado: Aplicações não devem ser apresentadas como se fossem o sentido literal do versículo.
+------------------------------------------------------------------------
+
+PROMPT 03 | Ensino bíblico e EBD | Plano de leitura e discipulado
+Objetivo: Planejar encontros acompanhados
+Quando usar: Ao criar jornada de estudo
+PROMPT:
+Organize uma jornada de [SEMANAS] semanas para [PÚBLICO] sobre [TEMA BÍBLICO], indicando por encontro referências a serem verificadas, objetivo, leitura prévia, duas perguntas de observação e uma aplicação prática. Não invente versículos, não transcreva longas passagens e não substitua acompanhamento pastoral. Inclua espaço para perguntas e revisão dos encontros.
+Campos: [SEMANAS], [PÚBLICO], [TEMA BÍBLICO]
+Refinamento: Adapte para encontros de [DURAÇÃO] com participantes sem familiaridade bíblica.
+Cuidado: A liderança deve revisar escolhas de textos e sequência doutrinária.
+------------------------------------------------------------------------
+
+PROMPT 04 | Ensino bíblico e EBD | Atividade de revisão bíblica
+Objetivo: Reforçar aprendizagem sem decorar respostas prontas
+Quando usar: Após uma aula
+PROMPT:
+Crie uma atividade de revisão sobre [PASSAGEM] para [FAIXA ETÁRIA], com [NÚMERO] perguntas de múltipla escolha, duas perguntas abertas e um exercício de localizar informações no texto bíblico. Inclua gabarito separado com justificativa e referência para conferência. Não invente eventos ou personagens. O tempo total deve ser [TEMPO] e o material disponível é [MATERIAL].
+Campos: [PASSAGEM], [FAIXA ETÁRIA], [NÚMERO], [TEMPO], [MATERIAL]
+Refinamento: Reescreva as questões difíceis com frases menores, mantendo a fidelidade ao texto.
+Cuidado: Conferir gabarito diretamente na passagem.
+------------------------------------------------------------------------
+
+PROMPT 05 | Ministério infantil | Aula lúdica e segura
+Objetivo: Traduzir ensino para faixa etária
+Quando usar: No planejamento semanal
+PROMPT:
+Atue como auxiliar pedagógico para o ministério infantil. Monte uma aula de [MINUTOS] para crianças de [IDADES] sobre [PASSAGEM], com leitura bíblica, explicação apropriada, brincadeira segura com [MATERIAIS] e três perguntas. Diferencie o relato bíblico de exemplos imaginados. Oriente supervisão adulta, participação inclusiva e avaliação dos riscos. Não solicite nomes, fotos ou dados de crianças.
+Campos: [MINUTOS], [IDADES], [PASSAGEM], [MATERIAIS]
+Refinamento: Troque a brincadeira por opção sentada e de baixo ruído.
+Cuidado: Revisar segurança, adequação etária e conteúdo bíblico.
+------------------------------------------------------------------------
+
+PROMPT 06 | Ministério infantil | História ilustrativa responsável
+Objetivo: Criar ilustração para uma lição
+Quando usar: Quando a turma precisa de um exemplo concreto
+PROMPT:
+Crie uma história FICTÍCIA, curta e apropriada a [IDADE], para ilustrar [VALOR], relacionado à leitura de [PASSAGEM]. Não atribua falas fictícias a personagens bíblicos nem apresente a história como relato bíblico. Inclua título, narrativa de até [PALAVRAS] palavras e duas perguntas. Marque claramente que se trata de ilustração criada.
+Campos: [IDADE], [VALOR], [PASSAGEM], [PALAVRAS]
+Refinamento: Deixe a história mais simples e acrescente participação dos ouvintes.
+Cuidado: Manter distinção explícita entre Bíblia e ficção.
+------------------------------------------------------------------------
+
+PROMPT 07 | Ministério infantil | Atividade acessível
+Objetivo: Incluir diferentes necessidades
+Quando usar: Ao adaptar atividade existente
+PROMPT:
+Adapte a atividade [DESCRIÇÃO] para crianças de [IDADE], incluindo opções para participantes com diferentes ritmos de leitura, movimento e atenção, sem presumir diagnósticos. Use somente [MATERIAIS] e limite a [TEMPO]. Sugira instruções orais, participação voluntária e plano alternativo, com supervisão dos responsáveis.
+Campos: [DESCRIÇÃO], [IDADE], [MATERIAIS], [TEMPO]
+Refinamento: Crie uma versão sem escrita e outra em pequenos grupos.
+Cuidado: Não coletar informações clínicas ou pessoais da criança em serviços públicos de IA.
+------------------------------------------------------------------------
+
+PROMPT 08 | Ministério infantil | Roteiro de recado aos responsáveis
+Objetivo: Comunicar objetivos e recursos
+Quando usar: Antes de encontro ou atividade
+PROMPT:
+Escreva um recado cordial aos responsáveis sobre [ATIVIDADE] para crianças de [IDADE]. Inclua somente estas informações confirmadas: [DATA], [HORÁRIO], [LOCAL], [MATERIAL]. Explique objetivo geral e como obter orientações com a equipe. Não invente responsáveis, contatos, autorização ou promessas. Use até [PALAVRAS] palavras e sinalize campos ausentes como [CONFIRMAR].
+Campos: [ATIVIDADE], [IDADE], [DATA], [HORÁRIO], [LOCAL], [MATERIAL], [PALAVRAS]
+Refinamento: Prepare versão de 50 palavras para WhatsApp.
+Cuidado: Revisar informações e políticas de consentimento da igreja.
+------------------------------------------------------------------------
+
+PROMPT 09 | Adolescentes e jovens | Encontro temático
+Objetivo: Estruturar programação acolhedora
+Quando usar: No planejamento do encontro
+PROMPT:
+Atue como auxiliar de planejamento de encontro de adolescentes. Monte programação de [DURAÇÃO] sobre [TEMA] para [IDADE], com equipe de [VOLUNTÁRIOS] e orçamento [LIMITE]. Inclua acolhida, leitura bíblica a confirmar pela liderança, conversa, dinâmica segura e encerramento. Não proponha exposição pública de histórias íntimas. Entregue cronograma em tabela, materiais e pontos que exigem aprovação.
+Campos: [DURAÇÃO], [TEMA], [IDADE], [VOLUNTÁRIOS], [LIMITE]
+Refinamento: Crie alternativa para participantes tímidos e para pouco espaço.
+Cuidado: Supervisão adulta, cuidado pastoral e proteção de menores.
+------------------------------------------------------------------------
+
+PROMPT 10 | Adolescentes e jovens | Dinâmica em pequenos grupos
+Objetivo: Favorecer participação e escuta
+Quando usar: Para aprofundar tema de reunião
+PROMPT:
+Proponha três dinâmicas colaborativas de [TEMPO] para [QUANTIDADE] adolescentes sobre [TEMA], usando [MATERIAIS]. Cada dinâmica deve ter objetivo, passos, perguntas finais, nível de exposição pessoal e alternativa para não participar. Evite competição humilhante, confidências forçadas, contato físico obrigatório e identificação de pessoas reais.
+Campos: [TEMPO], [QUANTIDADE], [TEMA], [MATERIAIS]
+Refinamento: Selecione a mais inclusiva e simplifique para 15 minutos.
+Cuidado: O responsável avalia segurança física e emocional.
+------------------------------------------------------------------------
+
+PROMPT 11 | Adolescentes e jovens | Perguntas para debate
+Objetivo: Apoiar conversa bíblica respeitosa
+Quando usar: Após escolha do tema
+PROMPT:
+Crie oito perguntas abertas para encontro de [FAIXA ETÁRIA] sobre [TEMA], após leitura de [PASSAGEM]. Agrupe em observação, reflexão e aplicação. Evite linguagem de julgamento e perguntas que obriguem revelações de intimidade. Sugira frases para o facilitador acolher discordâncias e indique pontos que devem ser examinados na Bíblia.
+Campos: [FAIXA ETÁRIA], [TEMA], [PASSAGEM]
+Refinamento: Reduza para cinco perguntas e proponha tempo por rodada.
+Cuidado: Não transformar discussão em diagnóstico ou aconselhamento automatizado.
+------------------------------------------------------------------------
+
+PROMPT 12 | Adolescentes e jovens | Convite para evento jovem
+Objetivo: Divulgar com linguagem adequada
+Quando usar: Após confirmação dos dados
+PROMPT:
+Redija três versões de convite para [EVENTO] com público [IDADE]: uma para WhatsApp, uma legenda para rede social e uma fala de 20 segundos. Use apenas [DATA], [HORA], [LOCAL], [INSCRIÇÃO] confirmados. Tom acolhedor, sem pressão emocional ou promessas espirituais específicas. Mantenha qualquer informação ausente como [CONFIRMAR].
+Campos: [EVENTO], [IDADE], [DATA], [HORA], [LOCAL], [INSCRIÇÃO]
+Refinamento: Faça versão mais curta e sem emojis.
+Cuidado: Validar imagem de menores e autorização antes da divulgação.
+------------------------------------------------------------------------
+
+PROMPT 13 | Louvor e música | Planejamento de ensaio
+Objetivo: Aproveitar tempo de equipe
+Quando usar: Antes do ensaio
+PROMPT:
+Monte pauta de ensaio de [DURAÇÃO] para equipe de louvor com [INSTRUMENTOS/VOZES], considerando [MÚSICAS INFORMADAS]. Distribua aquecimento, alinhamento, passagem por música, transições e encerramento. Faça checklist de equipamento e responsáveis por função. Não invente cifras, letras ou arranjos e não reproduza conteúdo musical protegido.
+Campos: [DURAÇÃO], [INSTRUMENTOS/VOZES], [MÚSICAS INFORMADAS]
+Refinamento: Adapte para atraso de 15 minutos, priorizando transições críticas.
+Cuidado: Equipe musical confere conteúdo, direitos e adequação litúrgica.
+------------------------------------------------------------------------
+
+PROMPT 14 | Louvor e música | Preparação de reunião da equipe
+Objetivo: Organizar decisões e comunicação
+Quando usar: Antes de reunião ministerial
+PROMPT:
+Crie uma pauta de [MINUTOS] para reunião de [EQUIPE], abordando [ASSUNTOS], com ordem, tempo por tópico, decisão esperada, responsável por registrar e próximos passos. Inclua momento de escuta e comunhão. Não invente falas, decisões tomadas nem atribua opiniões a integrantes.
+Campos: [MINUTOS], [EQUIPE], [ASSUNTOS]
+Refinamento: Reduza a pauta para três prioridades e crie checklist pós-reunião.
+Cuidado: Ata deve refletir exclusivamente decisões realmente tomadas.
+------------------------------------------------------------------------
+
+PROMPT 15 | Louvor e música | Comunicação de ensaio e evento
+Objetivo: Enviar recados objetivos
+Quando usar: Após confirmar programação
+PROMPT:
+Reescreva a mensagem abaixo para voluntários do louvor, em tom claro e cordial. Preserve somente os dados presentes e organize em data, horário, local, preparo e confirmação de presença. Mensagem original: [TEXTO]. Não invente repertório, compromisso ou responsáveis. Entregue versão breve para WhatsApp.
+Campos: [TEXTO]
+Refinamento: Faça uma versão com até cinco linhas e destaque dados pendentes.
+Cuidado: Revisar datas e responsáveis antes de enviar.
+------------------------------------------------------------------------
+
+PROMPT 16 | Comunicação e mídia | Calendário editorial da igreja
+Objetivo: Organizar publicações
+Quando usar: No planejamento mensal
+PROMPT:
+Monte calendário de comunicação para [PERÍODO] com [EVENTOS CONFIRMADOS] e público [PÚBLICO]. Sugira publicações informativas, lembretes e conteúdo de serviço, com canal, objetivo, data relativa e status de aprovação. Não invente eventos ou depoimentos. Deixe datas ausentes como [CONFIRMAR] e respeite a identidade e os valores da igreja.
+Campos: [PERÍODO], [EVENTOS CONFIRMADOS], [PÚBLICO]
+Refinamento: Reduza a três publicações semanais de maior impacto.
+Cuidado: Toda publicação exige revisão e autorização.
+------------------------------------------------------------------------
+
+PROMPT 17 | Comunicação e mídia | Revisão de anúncio
+Objetivo: Melhorar clareza sem inventar fatos
+Quando usar: Antes de publicar
+PROMPT:
+Atue como revisor de comunicação da igreja. Revise o anúncio [TEXTO] para [CANAL] e público [DESTINATÁRIOS]. Melhore gramática, clareza, acessibilidade e cordialidade, mas preserve todos os fatos. Não crie data, endereço, promessa ou contato ausente. Liste separadamente os pontos a confirmar antes da publicação.
+Campos: [TEXTO], [CANAL], [DESTINATÁRIOS]
+Refinamento: Crie uma versão formal e outra acolhedora com o mesmo conteúdo.
+Cuidado: O responsável deve aprovar versão final e imagem associada.
+------------------------------------------------------------------------
+
+PROMPT 18 | Comunicação e mídia | Briefing de arte e vídeo
+Objetivo: Orientar equipe criativa
+Quando usar: Antes da produção de mídia
+PROMPT:
+Elabore um briefing criativo para divulgação de [EVENTO/TEMA] em [FORMATO], dirigido a [PÚBLICO], contendo objetivo, mensagem central, textos obrigatórios confirmados, tom visual, sugestão de cores, acessibilidade e checklist de revisão. Não invente logotipo, foto, depoimento ou autorização. Marque campos pendentes e evite qualquer imagem que sugira evento real inexistente.
+Campos: [EVENTO/TEMA], [FORMATO], [PÚBLICO]
+Refinamento: Crie duas propostas visuais distintas com o mesmo conteúdo factual.
+Cuidado: Verificar direitos de imagem, marca, música e transparência sobre imagens sintéticas.
+------------------------------------------------------------------------
+
+PROMPT 19 | Eventos e administração | Escala equilibrada de voluntários
+Objetivo: Organizar funções e disponibilidade
+Quando usar: Antes de um mês de cultos, aulas ou eventos
+PROMPT:
+Atue como assistente de planejamento de escalas da igreja. Organize uma escala para [PERÍODO], com funções [FUNÇÕES] e encontros [DATAS/HORÁRIOS]. Use APENAS os códigos fictícios de voluntários e disponibilidades informadas em [TABELA DE DISPONIBILIDADE]. Respeite indisponibilidades, incompatibilidades de função, descanso mínimo [INTERVALO] e limite [MÁXIMO DE ESCALAS] por pessoa. Distribua as oportunidades de forma tão equilibrada quanto possível, preservando competências necessárias e evitando dois postos simultâneos. Entregue: 1) tabela por data/função/voluntário; 2) contagem por voluntário; 3) vagas sem cobertura; 4) conflitos e exceções; 5) perguntas que faltam responder. NUNCA invente disponibilidade ou confirme designações automaticamente. Se não houver solução, destaque as restrições inviáveis e ofereça alternativas para aprovação humana.
+Campos: [PERÍODO], [FUNÇÕES], [DATAS/HORÁRIOS], [TABELA DE DISPONIBILIDADE], [INTERVALO], [MÁXIMO DE ESCALAS]
+Refinamento: Reorganize priorizando menos escalas consecutivas e mostre o que mudou sem desrespeitar indisponibilidades.
+Cuidado: Use códigos ou dados autorizados; coordenador confirma disponibilidade, aptidão, regras internas e publica a escala. Revisar conflitos manualmente.
+------------------------------------------------------------------------
+
+PROMPT 20 | Eventos e administração | Checklist de evento
+Objetivo: Reduzir falhas operacionais
+Quando usar: No início de um projeto
+PROMPT:
+Crie um plano de execução para [EVENTO] em [DATA], público estimado [PESSOAS], com equipe [FUNÇÕES] e recursos [MATERIAIS/ORÇAMENTO]. Divida em 30 dias antes, semana anterior, véspera, dia e pós-evento. Para cada tarefa indique responsável por função, dependência, status e risco. Não invente dados faltantes; marque [CONFIRMAR]. Inclua segurança, acessibilidade e plano alternativo.
+Campos: [EVENTO], [DATA], [PESSOAS], [FUNÇÕES], [MATERIAIS/ORÇAMENTO]
+Refinamento: Reordene tarefas pelo caminho crítico e simplifique para equipe pequena.
+Cuidado: Liderança deve validar recursos, autorizações e exigências locais.
+------------------------------------------------------------------------
+
+PROMPT 21 | Eventos e administração | Ata e plano de ação
+Objetivo: Organizar encaminhamentos de reunião
+Quando usar: Depois de reunião com anotações não confidenciais
+PROMPT:
+Transforme estas anotações não confidenciais [ANOTAÇÕES] em minuta de ata com temas discutidos, decisões EXPRESSAMENTE registradas, responsáveis identificados por função, prazos confirmados e pendências. Não invente decisões, compromissos ou nomes. Separe “decisões confirmadas” de “propostas em aberto” e inclua checklist de validação com os participantes.
+Campos: [ANOTAÇÕES]
+Refinamento: Crie somente uma lista de ações priorizadas, sem alterar as decisões.
+Cuidado: Nunca tratar minuta gerada como ata aprovada sem validação.
+------------------------------------------------------------------------
+
+PROMPT 22 | Evangelismo e ação social | Planejamento de ação solidária
+Objetivo: Organizar recursos com dignidade
+Quando usar: Antes de mobilização comunitária
+PROMPT:
+Ajude uma equipe cristã a planejar [AÇÃO SOCIAL] para [PÚBLICO GERAL], com voluntários [QUANTIDADE] e recursos [RECURSOS]. Crie objetivos, etapas, materiais, funções, acolhimento respeitoso, escuta das necessidades e indicadores simples de execução. Não exponha histórias pessoais, não condicione ajuda à participação religiosa e não invente parcerias. Destaque medidas de proteção e decisões para liderança.
+Campos: [AÇÃO SOCIAL], [PÚBLICO GERAL], [QUANTIDADE], [RECURSOS]
+Refinamento: Adapte o plano para metade do orçamento e preserve a dignidade no atendimento.
+Cuidado: Respeitar consentimento, privacidade e critérios definidos pelo projeto.
+------------------------------------------------------------------------
+
+PROMPT 23 | Evangelismo e ação social | Preparação da equipe de acolhimento
+Objetivo: Capacitar atendimento respeitoso
+Quando usar: Antes de visita ou ação
+PROMPT:
+Prepare uma orientação breve para [NÚMERO] voluntários de acolhimento em [CONTEXTO]. Inclua postura de escuta, apresentação clara, respeito a limites, acessibilidade, encaminhamento a responsáveis e situações em que buscar ajuda especializada. Evite roteiros manipulativos, promessas de cura e coleta desnecessária de informações pessoais. Entregue checklist de uma página.
+Campos: [NÚMERO], [CONTEXTO]
+Refinamento: Transforme em treinamento de 20 minutos com duas simulações fictícias.
+Cuidado: Questões de saúde, risco e segurança devem seguir protocolos e profissionais apropriados.
+------------------------------------------------------------------------
+
+PROMPT 24 | Evangelismo e ação social | Convite para participar e servir
+Objetivo: Mobilizar sem constranger
+Quando usar: Quando a equipe quer reunir colaboradores
+PROMPT:
+Escreva um convite respeitoso para participar de [PROJETO], explicando propósito, público, atividades e como colaborar. Use somente estas informações confirmadas: [DATA], [LOCAL], [CONTATO], [NECESSIDADES]. Ofereça duas versões: WhatsApp e anúncio breve. Não utilize relatos de beneficiários, fotos sem autorização ou pressão espiritual. Marque dados não confirmados.
+Campos: [PROJETO], [DATA], [LOCAL], [CONTATO], [NECESSIDADES]
+Refinamento: Adapte para voluntários novos, com perguntas frequentes sobre tarefas.
+Cuidado: Revisar transparência sobre finalidade e necessidades reais.
+------------------------------------------------------------------------
+
+CHECKLIST: Bíblia e contexto; informações confirmadas; privacidade; segurança; direitos; aprovação da liderança.
